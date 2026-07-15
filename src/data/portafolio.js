@@ -1,5 +1,5 @@
 export const data = {
-    name: "Carlos Vicente",
+    name: "Martín Maldonado",
     email: "010maldonadocarlos@gmail.com",
     role: "Full Stack Developer",
     github: "https://github.com/cvmaldonado",
