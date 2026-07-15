@@ -1,18 +1,22 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
+import Navbar from './components/Navbar.jsx'
+import Hero from './components/Hero.jsx'
+import Skills from './components/Skills.jsx'
+import Experience from './components/Experience.jsx'
+import Stack from './components/Stack.jsx'
+import Contact from './components/Contact.jsx'
 
 function App() {
   return (
-    <main>
-      <h1>Martín Maldonado</h1>
-      <h2>Desarrollador Full Stack</h2>
-      <p>
-        Portfolio personal creado con React y Vite.
-      </p>
-    </main>
+    <div className="bg-zinc-950 text-zinc-100 min-h-screen">
+      <Navbar />
+      <main>
+        <Hero />
+        <Skills />
+        <Experience />
+        <Stack />
+        <Contact />
+      </main>
+    </div>
   )
 }
 
