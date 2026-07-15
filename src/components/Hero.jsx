@@ -1,4 +1,5 @@
 import { data } from "../data/portafolio.js";
+import cv from "../assets/CarlosVicenteCV.pdf";
 
 export default function Hero() {
   return (
@@ -29,8 +30,10 @@ export default function Hero() {
 
         {/* Bio */}
         <p className="text-stone-400 text-lg max-w-xl leading-relaxed mb-12">
-          Building web apps from database to UI. Passionate about clean code,
-          real-world problem solving, and continuously growing as an engineer.
+          I build the layer between the database and the interface — REST APIs
+          in Node.js, SQL that carries real business logic, and the React /
+          Angular screens that consume them. Not tutorial projects: systems that
+          run in production and keep running.
         </p>
 
         {/* Stats */}
@@ -59,15 +62,23 @@ export default function Hero() {
 
         {/* CTAs */}
         <div className="flex flex-wrap gap-4">
-          
-           <a href="#contact"
+          <a
+            href="#contact"
             className="bg-[#c96442] text-white px-7 py-3 font-bold text-sm hover:bg-[#d97a5f] transition-colors tracking-wide"
           >
             Get in touch
           </a>
 
-          
-           <a href={data.github}
+          <a
+            href={cv}
+            download
+            className="border border-stone-700 px-7 py-3 text-sm text-stone-300 hover:border-[#c96442] hover:text-[#c96442] transition-colors tracking-wide"
+          >
+            Download CV
+          </a>
+
+          <a
+            href={data.github}
             target="_blank"
             rel="noopener noreferrer"
             className="border border-stone-700 px-7 py-3 text-sm text-stone-300 hover:border-stone-400 hover:text-white transition-colors tracking-wide"

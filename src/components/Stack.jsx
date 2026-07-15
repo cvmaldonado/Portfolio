@@ -9,27 +9,34 @@ export default function Stack() {
           Toolkit
         </p>
       </div>
-      <h2 className="text-3xl font-bold mb-12 text-white">Technologies</h2>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <h2 className="text-5xl md:text-6xl font-serif mb-4">
+        <span className="text-white">The </span>
+        <span className="text-[#c96442] italic">stack</span>
+        <span className="text-white"></span>
+      </h2>
+
+      <p className="text-stone-400 text-lg mb-16 max-w-xl">
+        The tools behind what's in <span className="text-stone-200">Work</span>{" "}
+        — not a wishlist, things I use week to week.
+      </p>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-14">
         {Object.entries(data.stack).map(([category, items]) => (
-          <div
-            key={category}
-            className="bg-stone-950 border border-stone-800 p-6 hover:border-stone-700 transition-colors"
-          >
-            <p className="text-stone-300 text-sm font-mono uppercase tracking-widest mb-4">
+          <div key={category}>
+            <p className="text-[#c96442] font-mono text-xs tracking-widest uppercase mb-3 pb-3 border-b border-stone-800">
               {category}
             </p>
-            <div className="flex flex-wrap gap-2">
-              {items.map((item) => (
-                <span
-                  key={item}
-                  className="text-xs text-stone-300 border border-stone-700 px-3 py-1 hover:border-[#c96442] hover:text-[#c96442] transition-colors"
-                >
-                  {item}
-                </span>
+            <ul className="space-y-3">
+              {items.map((item, i) => (
+                <li key={item} className="flex items-baseline gap-3">
+                  <span className="text-stone-600 font-mono text-xs w-5">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <span className="text-stone-200 text-sm">{item}</span>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         ))}
       </div>
