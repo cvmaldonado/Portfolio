@@ -1,5 +1,5 @@
 import { data } from "../data/portafolio.js";
-import cv from "../assets/CarlosVicenteCV.pdf";
+import cv from "../assets/MartínMaldonadoCV.pdf";
 
 export default function Hero() {
   return (
