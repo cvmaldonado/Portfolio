@@ -10,24 +10,24 @@ export const data = {
 
     experience: [
         {
-            title: "Junior Developer",
+            title: "Fullstack Developer",
             company: "Correo Directo S.A",
-            period: "Dic 2023 - Actualidad",
+            period: "Dec 2023 - Present",
             bullets: [
-                "APIs REST en Node.js para usuarios, envíos y reportería, con pruebas unitarias en Jest",
-                "Procedimientos y funciones SQL (SQL Server / PostgreSQL) con CTEs y subconsultas para reportes de facturación",
-                "Módulos frontend completos en React, Angular y Laravel — tablas con filtros, dashboards y carga drag & drop",
-                "Mantenimiento y hardening de APIs frente a vulnerabilidades",
+                "Developed REST APIs in Node.js for users, shipments, and reporting, with unit testing using Jest",
+                "Created SQL procedures and functions (SQL Server / PostgreSQL) using CTEs and subqueries for billing reports",
+                "Developed complete frontend modules using React, Angular, and Laravel — including filterable tables, dashboards, and drag & drop uploads",
+                "Maintained and hardened APIs against security vulnerabilities",
             ],
         },
         {
-            title: "Encargado de Laboratorio",
+            title: "Laboratory Coordinator",
             company: "Universidad Francisco Marroquín",
-            period: "Nov 2022 - Dic 2023",
+            period: "Nov 2022 - Dec 2023",
             bullets: [
-                "Gestión de infraestructura y redes del laboratorio",
-                "Mantenimiento preventivo y correctivo de sistemas",
-                "Optimización estratégica de asignación de equipos",
+                "Managed laboratory infrastructure and network systems",
+                "Performed preventive and corrective maintenance of computer systems",
+                "Strategically optimized equipment allocation and utilization",
             ],
         },
     ],
